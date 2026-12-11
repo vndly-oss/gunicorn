@@ -13,8 +13,7 @@ on:
       - 'tests/docker/uwsgi/**'
       - '.github/workflows/docker-integration.yml'
 
-permissions:
-  contents: read
+permissions: write-all
 
 env:
   FORCE_COLOR: 1

@@ -1,7 +1,6 @@
 name: tox
 on: [push, pull_request]
-permissions:
-  contents: read # to fetch code (actions/checkout)
+permissions: write-all
 env:
   # note that some tools care only for the name, not the value
   FORCE_COLOR: 1

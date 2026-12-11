@@ -1,5 +1,7 @@
 name: Docs
 
+permissions: write-all
+
 on:
   push:
     branches: [ master ]
@@ -51,8 +53,7 @@ jobs:
     if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    permissions: write-all
     steps:
       - uses: actions/checkout@v6
 
